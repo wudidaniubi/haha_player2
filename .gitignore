@@ -1,0 +1,140 @@
+# This file is used to ignore files which are generated
+# ----------------------------------------------------------------------------
+
+*~
+*.autosave
+*.a
+*.core
+*.moc
+*.o
+*.obj
+*.orig
+*.rej
+*.so
+*.so.*
+*_pch.h.cpp
+*_resource.rc
+*.qm
+.#*
+*.*#
+core
+!core/
+tags
+.DS_Store
+.directory
+*.debug
+Makefile*
+*.prl
+*.app
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+Thumbs.db
+*.res
+*.rc
+/.qmake.cache
+/.qmake.stash
+
+# qtcreator generated files
+*.pro.user*
+*.qbs.user*
+CMakeLists.txt.user*
+
+# xemacs temporary files
+*.flc
+
+# Vim temporary files
+.*.swp
+
+# Visual Studio generated files
+*.ib_pdb_index
+*.idb
+*.ilk
+*.pdb
+*.sln
+*.suo
+*.vcproj
+*vcproj.*.*.user
+*.ncb
+*.sdf
+*.opensdf
+*.vcxproj
+*vcxproj.*
+
+# MinGW generated files
+*.Debug
+*.Release
+
+# Python byte code
+*.pyc
+
+# Binaries
+# --------
+*.dll
+*.exe
+
+# Directories with generated files
+.moc/
+.obj/
+.pch/
+.rcc/
+.uic/
+/build*/
+
+# ==========================================================
+# 追加：恢复后归档提交排除规则
+# ==========================================================
+
+# Build (explicit)
+build/
+build-*/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+build.ninja
+.ninja_deps
+.ninja_log
+
+# Runtime
+logs/
+*.log
+
+# Media
+downloads/
+*.mp4
+*.mkv
+*.mov
+*.flv
+*.ts
+*.avi
+
+# FFmpeg external dependency
+3rdparty/ffmpeg/
+3rdparty/ffmpeg_bak/
+3rdparty/ffmpeg_backup/
+3rdparty/ffmpeg_lavc63_bak/
+3rdparty/ffmpeg*.zip
+3rdparty/ffmpeg*.7z
+3rdparty/ffmpeg*.tar.gz
+
+# Dependency archives
+3rdparty/*.zip
+3rdparty/*.7z
+3rdparty/*.tar.gz
+
+# Recovery / backup artifacts
+*_recovery*
+*_backup*
+*_bak/
+
+# IDE / temporary
+.vs/
+*.VC.db
+*.VC.VC.opendb
+Desktop.ini
+*.tmp
+*.old
+
+# Qt Creator project config dir
+.qtcreator/
